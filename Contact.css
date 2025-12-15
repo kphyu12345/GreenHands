@@ -1,0 +1,487 @@
+body {
+      background-color: rgba(244, 238, 238, 0.858);
+      background-repeat: no-repeat;
+      background-size: cover;
+      overflow-x: hidden;
+      background-attachment: fixed;
+      background-position: center;
+}
+
+/* NAVBAR */
+.navbar {
+  background-color: rgb(21, 48, 21);
+  position: sticky;
+  top: 0;
+}
+nav ul{
+  width: 100%;
+  list-style: none;
+  display: flex;
+  justify-content: flex-end;
+  align-items:flex-end;
+}
+.nav-item{
+  font-family: 'Times New Roman', Times, serif;
+}
+.nav-link:hover{
+  color: #478902c5;
+}
+.dropdown-item:hover{
+  color: #478902c5;
+}
+      
+.roundbox{
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 12px;
+    width: 330px;
+    height: 30px;
+    outline: none;
+    border: 1px solid black;
+    border-radius: 10px;
+    background: transparent ;
+    border-radius: 3px;
+}
+.intro{
+  font-size: 15px;
+  color: #1d3406;
+  font-family: 'Times New Roman', Times, serif;
+  border: 1px solid rgb(11, 96, 11);
+  padding: 15px;
+  margin-top: 50px;
+  width: 90%;
+  margin-left: 50px;
+}
+.main {
+    margin-left: 20px;
+    text-align: center;
+    margin: auto;
+    margin-top: 150px;
+    width: 480px;
+    height: 500px;
+    color: black;
+}
+.Fname{
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 12px;
+  width: 150px;
+}
+.Lname{
+  margin-left: 50px;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 12px;
+  width: 150px;
+}
+.main form{
+padding-top: 25px;
+width: 250px;
+margin-left: 30px;
+}
+.email{
+  width: 340px;
+  font-size: 12px;
+  margin-right: 50px;
+}
+.main label {
+  font-family: 'Times New Roman', Times, serif;
+    display: flex;
+    color: rgb(2, 54, 4);
+    font-size: 17px;
+    margin-top: 15px;
+  
+}
+#submit{
+  padding: 8px 25px;
+  border: 2px solid gray;
+  border-radius: 30px;
+  background: rgb(3, 104, 8);
+  font-size: bold;
+  font-family: 'Times New Roman', Times, serif;
+  color: white;
+  cursor: pointer;
+  text-align: center;
+  margin-top: 50px;
+  margin-left: 50px;
+}
+#submit:hover{
+  background-color: #152702;
+}
+.info-section {
+padding: 30px;
+animation: slideUp 1.2s ease-in-out;
+display: flex;
+text-align: center;
+margin-left: 20%;
+border-radius: 30px;
+width: 750px;
+margin-top: 20px;
+margin-right: 500px;
+position: absolute;
+
+}
+
+.info-box {
+width: 300px;
+text-align: center;
+margin: 20px;
+color: black;
+}
+
+
+.icon {
+width: 70px;
+height: 70px;
+background: #036017;
+border-radius: 50%;
+margin: 0 auto 15px;
+display: flex;
+justify-content: center;
+align-items: center;
+color: white;
+font-size: 32px;
+animation: pop 0.8s ease;
+
+}
+
+
+@keyframes pop {
+0% { transform: scale(0.5); opacity: 0; }
+100% { transform: scale(1); opacity: 1; }
+}
+
+
+.title {
+font-size: 20px;
+font-weight: bold;
+margin-bottom: 10px;
+color: #02360e;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+.info-text {
+color: rgb(3, 48, 3);
+font-size: 14px;
+font-family: 'Times New Roman', Times, serif;
+
+}
+h3{
+    font-family: 'Times New Roman', Times, serif;
+    margin-top: 50px;
+    text-align: center;
+}
+
+textarea{
+  width: 700px;
+  height: 250px;
+  font-size: 16px;
+  padding: 40px;
+  border: 1px solid #ccc;
+  background-color: #f9f9f9;
+}
+
+.container {
+  position: relative;
+  width: 50%;
+}
+
+.image {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-left: 5%;
+  margin-top: 10%;
+}
+
+.overlay {
+  position: absolute;
+  bottom: 100%;
+  left: 6.82%;
+  right: 0;
+  background-color: #084303ea;
+  overflow: hidden;
+  width: 96%;
+  height:0;
+  transition: .5s ease;
+}
+
+.container:hover .overlay {
+  bottom: 0;
+  height: 100%;
+}
+
+.text {
+  color: white;
+  font-size: 15px;
+  font-family: 'Times New Roman', Times, serif;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  -webkit-transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.contact-box h2{
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color: #244302;
+}
+.contact-box p{
+  font-family: 'Times New Roman', Times, serif;
+  color: #152702;
+}
+
+.contact-box h2 {
+  margin-top: 0;
+}
+
+/* FOOTER */
+footer {
+  background-color: rgb(21, 48, 21);
+  color: white;
+  padding: 50px 0;
+  font-size: 14px;
+}
+
+footer h4 {
+  color: #c90c0c;
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+}
+.Quick-links a:hover{
+  color: #d1e5c9;
+}
+.fa {
+  padding: 8px;
+  border: 1px solid #248102;
+  border-radius: 50%;
+  margin: 3px;
+}
+
+/* ================= RESPONSIVE IMPROVEMENTS ================= */
+
+/* Tablet (768px and up) */
+@media (max-width: 991px) {
+  .main {
+    margin-top: 50px;
+    width: 90%;
+    height: auto;
+  }
+  
+  .main form {
+    width: 100%;
+    margin-left: 0;
+    padding: 20px;
+  }
+  
+  .Fname, .Lname, .email, .roundbox {
+    width: 100% ;
+    margin-bottom: 15px;
+  }
+  
+  .Lname {
+    margin-left: 0 ;
+  }
+  
+  #submit {
+    margin-left: 0 ;
+    width: 100%;
+    max-width: 300px;
+  }
+  
+  textarea {
+    width: 100%;
+    max-width: 500px;
+    height: 150px;
+    padding: 15px;
+  }
+  
+  .container {
+    width: 100%;
+    margin: 20px 0;
+  }
+  
+  .image {
+    margin-left: 0;
+    margin-top: 0;
+  }
+  
+  .overlay {
+    left: 0 ;
+    width: 100% ;
+  }
+}
+
+/* Mobile (768px and below) */
+@media (max-width: 768px) {
+  body {
+    background-attachment: scroll;
+  }
+  
+  .main {
+    margin-top: 30px;
+    width: 95%;
+    padding: 20px;
+  }
+  
+  .main label {
+    font-size: 16px;
+    justify-content: flex-start;
+  }
+  
+  .row {
+    margin: 0;
+  }
+  
+  .col-6 {
+    padding: 10px 5px;
+  }
+  
+  /* Fix info-section for mobile */
+  .info-section {
+    position: relative ;
+    margin: 30px auto ;
+    width: 95% ;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    margin-left: 0 ;
+    margin-right: 0 ;
+  }
+  
+  .info-box {
+    width: 100%;
+    max-width: 350px;
+    margin: 15px 0;
+  }
+  
+  .icon {
+    width: 60px;
+    height: 60px;
+    font-size: 24px;
+  }
+  
+  /* Fix overlay for mobile */
+  .overlay {
+    left: 0 ;
+    width: 100%;
+    font-size: 14px;
+  }
+  
+  .text {
+    font-size: 14px;
+    padding: 10px;
+  }
+  
+  footer .row {
+    text-align: center ;
+  }
+  
+  footer .col-md-4 {
+    margin-bottom: 30px;
+  }
+}
+
+/* Small mobile (576px and below) */
+@media (max-width: 576px) {
+  .navbar-brand img {
+    width: 50px;
+  }
+  
+  .main {
+    margin-top: 20px;
+    padding: 15px;
+  }
+  
+  #submit {
+    padding: 12px 20px;
+    font-size: 16px;
+  }
+  
+  .title {
+    font-size: 18px;
+  }
+  
+  .info-text {
+    font-size: 13px;
+  }
+  
+  footer {
+    padding: 30px 15px ;
+  }
+  
+  footer h4 {
+    font-size: 16px;
+  }
+}
+/* ADD THIS TO YOUR EXISTING CSS - Mobile Hover Fix for Image Overlay */
+
+/* Disable hover overlay on touch devices (phones/tablets) */
+@media (hover: none) and (pointer: coarse) {
+  .container:hover .overlay {
+    height: 0 ;
+    bottom: 100% ;
+  }
+  
+  .overlay {
+    display: none ;
+  }
+}
+
+/* ALSO add these mobile-specific fixes to your existing @media (max-width: 768px) section */
+@media (max-width: 768px) {
+  /* ... your existing mobile styles ... */
+  
+  /* DISABLE HOVER OVERLAY ON MOBILE */
+  .overlay {
+    display: none ;
+  }
+  
+  .container:hover .overlay {
+    display: none ;
+    height: 0 ;
+  }
+  
+  /* Optional: Add subtle mobile-friendly effect instead */
+  .container:active .overlay {
+    display: block ;
+    height: 100% ;
+    bottom: 0 ;
+  }
+}
+
+
+.fa {
+        padding: 8px;
+        font-size: 14.5px;
+        width: 30px;
+        text-align: center;
+        text-decoration: none;
+        margin: 1px 1px;
+        border-radius: 50%;
+      }
+      .fa:hover {
+        opacity: 0.7;
+        background-color: #116405;
+      }
+
+      .fa-facebook {
+        border: 1px solid #248102;
+        color: white;
+      }
+      .fa-twitter {
+        border: 1px solid #248102;
+        color: white;
+      }
+
+      .fa-google {
+        border: 1px solid #248102;
+        color: white;
+      }
+      .fa-youtube {
+        border: 1px solid #248102;
+        color: white;
+      }
